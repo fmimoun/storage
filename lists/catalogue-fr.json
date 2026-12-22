@@ -9,7 +9,7 @@
         "channel": "phone",
         "type": "allow",
         "hash": "14f8eebcd3796f52ad7c013a1c0692ae",
-        "item_count": 17,
+        "item_count": 18,
         "version": "2026-11-26T23:17:37.000000Z",
         "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-allow.78f02191f463a5bcb211a954454cb38f21fc4f6e4e96625fb8315c1699124f4c.jsonl",
         "mirror_file": "fr-allow.78f02191f463a5bcb211a954454cb38f21fc4f6e4e96625fb8315c1699124f4c.jsonl",
@@ -72,12 +72,12 @@
         "priority": 400,
         "channel": "phone",
         "type": "block",
-        "hash": "f10af10ec1e86617ad518db977468d56",
-        "item_count": 2234,
-        "version": "2026-12-20T23:02:35.000000Z",
-        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative-block.ef902f378135d305c2267c29adafccda89003c6871faba8aa0606ab47a53e2b9.jsonl",
-        "mirror_file": "fr-collaborative-block.ef902f378135d305c2267c29adafccda89003c6871faba8aa0606ab47a53e2b9.jsonl",
-        "rule_count": 2234
+        "hash": "1ddee3cc7c2338f04295c2162c748e24",
+        "item_count": 2258,
+        "version": "2026-12-21T23:02:35.000000Z",
+        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative-block.23e8ce95e0ffe97f2033a40d3146362f13469c3620c79851145bb3f6fa16efd1.jsonl",
+        "mirror_file": "fr-collaborative-block.23e8ce95e0ffe97f2033a40d3146362f13469c3620c79851145bb3f6fa16efd1.jsonl",
+        "rule_count": 2258
     },
     {
         "id": 9,
@@ -88,11 +88,11 @@
         "priority": 500,
         "channel": "phone",
         "type": "allow",
-        "hash": "e767f440ddbbc3c93fe158481b2acb74",
-        "item_count": 158303,
-        "version": "2026-12-20T23:02:35.000000Z",
-        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative.56a6ecc724be8f2fd1857f82906e594ed6000ea0f0ac3f968a492c8edfc516db.jsonl",
-        "mirror_file": "fr-collaborative.56a6ecc724be8f2fd1857f82906e594ed6000ea0f0ac3f968a492c8edfc516db.jsonl",
-        "rule_count": 158303
+        "hash": "5f968379daf4a14573a30004dbe39cbd",
+        "item_count": 158568,
+        "version": "2026-12-21T23:02:35.000000Z",
+        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative.81d040d072a3452f409c37a4864864c1ede88df0a95fc809ff8105ab1f1e9ae0.jsonl",
+        "mirror_file": "fr-collaborative.81d040d072a3452f409c37a4864864c1ede88df0a95fc809ff8105ab1f1e9ae0.jsonl",
+        "rule_count": 158568
     }
 ]
