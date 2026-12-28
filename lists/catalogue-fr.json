@@ -72,11 +72,11 @@
         "priority": 400,
         "channel": "phone",
         "type": "block",
-        "hash": "88cd35e1b22fa36ba2a239291e6c9a46",
+        "hash": "88c9cebbb3040317ebd3d0f1121a3e2b",
         "item_count": 2294,
-        "version": "2026-12-26T23:02:31.000000Z",
-        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative-block.953b7d5583fa1d44142da449345e85c8b92499b034759910602bdb991e1f8bd6.jsonl",
-        "mirror_file": "fr-collaborative-block.953b7d5583fa1d44142da449345e85c8b92499b034759910602bdb991e1f8bd6.jsonl",
+        "version": "2026-12-27T23:02:19.000000Z",
+        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative-block.344b7032055b47405787b9ae8f41dea2e576cb379ffb90e107575ea7cbe7bb8a.jsonl",
+        "mirror_file": "fr-collaborative-block.344b7032055b47405787b9ae8f41dea2e576cb379ffb90e107575ea7cbe7bb8a.jsonl",
         "rule_count": 2294
     },
     {
@@ -88,11 +88,11 @@
         "priority": 500,
         "channel": "phone",
         "type": "allow",
-        "hash": "068b62f99d86ff7d45e04deda76674e5",
-        "item_count": 159149,
-        "version": "2026-12-26T23:02:31.000000Z",
-        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative.49f30c59fd75b66522805e01910aae84bfdd0c76bb320075e1ad251987d14e3f.jsonl",
-        "mirror_file": "fr-collaborative.49f30c59fd75b66522805e01910aae84bfdd0c76bb320075e1ad251987d14e3f.jsonl",
-        "rule_count": 159149
+        "hash": "cbdac987441517b01d176107f5e4eca4",
+        "item_count": 159161,
+        "version": "2026-12-27T23:02:19.000000Z",
+        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative.c31262faa7d65c3ebfad4623eb4d92e57b965eca77758054fd0d056c646cbfe0.jsonl",
+        "mirror_file": "fr-collaborative.c31262faa7d65c3ebfad4623eb4d92e57b965eca77758054fd0d056c646cbfe0.jsonl",
+        "rule_count": 159161
     }
 ]
