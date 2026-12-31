@@ -72,12 +72,12 @@
         "priority": 400,
         "channel": "phone",
         "type": "block",
-        "hash": "b6b1c2ce3a47658283f34b9d0e642dd6",
-        "item_count": 2307,
-        "version": "2026-12-29T23:02:25.000000Z",
-        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative-block.08902de67e8e65a6a51f7436e286e8f0efc5f948757c6ba4226c3a2229540509.jsonl",
-        "mirror_file": "fr-collaborative-block.08902de67e8e65a6a51f7436e286e8f0efc5f948757c6ba4226c3a2229540509.jsonl",
-        "rule_count": 2307
+        "hash": "6838185e37e1712f6c673a3d67c8026c",
+        "item_count": 2314,
+        "version": "2026-12-30T23:02:36.000000Z",
+        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative-block.b894b7272e21d27db0a7ee7bd12dd6b5157fce98eb39c1396cd5585f43767d9e.jsonl",
+        "mirror_file": "fr-collaborative-block.b894b7272e21d27db0a7ee7bd12dd6b5157fce98eb39c1396cd5585f43767d9e.jsonl",
+        "rule_count": 2314
     },
     {
         "id": 9,
@@ -88,11 +88,11 @@
         "priority": 500,
         "channel": "phone",
         "type": "allow",
-        "hash": "f78cbd88280e844de4495ed26bb1981a",
-        "item_count": 159498,
-        "version": "2026-12-29T23:02:25.000000Z",
-        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative.82d79b219b6dcd43cf6dca0ee1544148d3bd3b2e68942aaf425037b68b2789fa.jsonl",
-        "mirror_file": "fr-collaborative.82d79b219b6dcd43cf6dca0ee1544148d3bd3b2e68942aaf425037b68b2789fa.jsonl",
-        "rule_count": 159498
+        "hash": "2724b3f2da683bec76946ac684285039",
+        "item_count": 159661,
+        "version": "2026-12-30T23:02:36.000000Z",
+        "download_url": "https://raw.githubusercontent.com/fmimoun/storage/main/lists/fr-collaborative.420c62d2e2ff98e227d9140f97b57f06797f823a65cc4464f3dd7e0634f0411a.jsonl",
+        "mirror_file": "fr-collaborative.420c62d2e2ff98e227d9140f97b57f06797f823a65cc4464f3dd7e0634f0411a.jsonl",
+        "rule_count": 159661
     }
 ]
